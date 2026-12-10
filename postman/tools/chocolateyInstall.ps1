@@ -1,13 +1,13 @@
 ﻿$packageName= 'postman'
 $toolsDir   = "$(Split-Path -Parent $MyInvocation.MyCommand.Definition)"
-$url64      = 'https://dl.pstmn.io/download/version/12.40.2/win64'
+$url64      = 'https://dl.pstmn.io/download/version/12.40.3/win64'
 
 $packageArgs = @{
   packageName   = $packageName
   fileType      = 'exe'
   silentArgs    = "-s"
   url64bit      = $url64
-  checksum64    = '2c8a148d0aae3f1bb0b782f63f791e1fb542122b1a226aab9945d7a3e2f3f761'
+  checksum64    = 'cb7dd2ed4a771d5b32ff8511d46bdafbcbdb2c71043397e99da613e1bdf76c5d'
   checksumType64= 'sha256'
 }
 
